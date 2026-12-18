@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { builtinSkills, findSkill } from '../src/agent/skills.ts';
+import { builtinSkills } from '../src/agent/skills.ts';
 
 describe('FUNDHER Million Dollar Book Wall outreach skill', () => {
   it('is discoverable as a built-in Kinetic playbook', () => {
